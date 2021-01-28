@@ -11,4 +11,4 @@ Development and implementation of front-end analytical tool](https://github.com/
 
 **[Application interface](https://github.com/EBRD-ProzorroA7-RiskIndicators-SASU/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-tools/wiki/Application-interface)**
 
-**[Source code](https://github.com/DPAteam/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-and-moni)**
+**[Source code](https://github.com/EBRD-ProzorroA7-RiskIndicators-SASU/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-tools)**
