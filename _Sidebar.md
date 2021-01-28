@@ -1,6 +1,6 @@
 ***WiKi***
 
-**[Home](https://github.com/DPAteam/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-and-moni/wiki)**
+**[Home](https://github.com/EBRD-ProzorroA7-RiskIndicators-SASU/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-tools/wiki)**
 
 **[Project description](https://github.com/DPAteam/Ukraine-Development-of-online-data-driven-monitoring-methodologies-and-piloting-analytical-and-moni)**
 
